@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { @apply bg-gray-50 text-gray-800; }
+.container { @apply max-w-6xl mx-auto px-4 }
+input { @apply border rounded px-3 py-2; }
+button { @apply bg-indigo-600 text-white rounded px-4 py-2; }
+.nav { @apply bg-white shadow p-4 flex gap-4 }
+
